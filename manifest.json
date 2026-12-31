@@ -1,0 +1,26 @@
+{
+  "id": "/Apex-Canvas/",
+  "name": "ApexCanvas \u2014 Painting Inventory",
+  "short_name": "ApexCanvas",
+  "description": "Painting inventory PWA with Inches/Cm auto-sync, editable Excel/CSV studio, PDF catalog, Clerk Auth & Supabase sync.",
+  "start_url": "/Apex-Canvas/",
+  "scope": "/Apex-Canvas/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f4efe4",
+  "theme_color": "#1e3a2f",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
